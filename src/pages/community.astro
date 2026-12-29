@@ -1,0 +1,73 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const pillars = [
+  { name: 'Body', text: 'Practices that restore, connect to and heal the physical self, through sound, movement and community care.' },
+  { name: 'Mind', text: 'Workshops, residencies and dialogue that grow self-awareness, mental wellness and personal storytelling.' },
+  { name: 'Soul', text: 'Performances, festivals and events that foster emotional and spiritual connection through the arts.' },
+];
+
+const teaching = [
+  { years: '2019 to 2026', place: 'American Conservatory Theater', role: 'Arts Educator in Residence. Original theater with students at Downtown and Hilltop High Schools.', link: '/theatre' },
+  { years: '2019 to 2021', place: 'Alvin Ailey', role: 'Personal development instructor for ages 11 to 14. Directed and produced a live multimedia piece.' },
+  { years: '2018 to 2021', place: 'Three Girls Theatre', role: 'Youth playwriting instructor.' },
+  { years: '2017 to 2018', place: 'Kaiser Permanente Educational Theater', role: 'Teaching artist and performer. Resilience workshops for young people across Northern California.' },
+];
+---
+
+<BaseLayout title="Community — Simago" description="Soul Speaks, teaching and community work by Simago in the Bay Area.">
+  <section class="bg-bg-primary pt-32 md:pt-40 pb-14 px-6 text-center">
+    <h1 class="font-heading font-light text-text-heading uppercase tracking-[0.35em]" style="font-size: clamp(1.5rem, 4vw, 2.5rem);">Community</h1>
+    <p class="font-body font-light text-text-heading leading-snug mt-8 max-w-2xl mx-auto" style="font-size: clamp(1.2rem, 2.4vw, 1.6rem);">Art, healing and learning, made with people.</p>
+  </section>
+
+  <!-- EDIT: SOUL SPEAKS -->
+  <section class="bg-bg-primary pb-20 md:pb-28" data-section="soul-speaks" id="soul-speaks">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <img src="/images/site/community-soundbath.jpg" alt="Simago playing crystal bowls while people rest on mats around her" class="w-full h-auto rounded-lg" />
+        <div>
+          <h2 class="font-heading font-light text-text-heading uppercase tracking-[0.3em]" style="font-size: clamp(1.4rem, 3.5vw, 2.2rem);">Soul Speaks</h2>
+          <p class="text-accent-gold text-xs tracking-[0.2em] uppercase mt-3">Founded by Simago</p>
+          <p class="font-body font-light text-text-heading leading-snug mt-8" style="font-size: clamp(1.2rem, 2.2vw, 1.5rem);">A cross-cultural collective rooted in the healing arts, dedicated to supporting the full connection and balance between mind, body and soul.</p>
+          <p class="font-body font-light text-text-primary leading-relaxed mt-6">We believe that true wellness, both personal and collective, begins with the sharing of holistic practices and artistic expression across cultures. Through wellness centered experiences, artistic events and community based learning, we open pathways to wellness, growth, joy and transformation.</p>
+          <p class="font-body font-light text-text-primary leading-relaxed mt-6">In 2023, the Soul Speaks Sound Bath Symphony brought together nine artists and musicians for a live sound bath jam session.</p>
+        </div>
+      </div>
+      <div class="grid md:grid-cols-3 gap-10 mt-20 pt-14 border-t border-white/[0.08]">
+        {pillars.map(p => (
+          <div>
+            <h3 class="font-heading font-light text-accent-gold uppercase tracking-[0.25em]">{p.name}</h3>
+            <p class="font-body font-light text-text-primary text-sm leading-relaxed mt-4">{p.text}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- EDIT: TEACHING -->
+  <section class="bg-bg-deep py-20 md:py-28" data-section="teaching" id="teaching">
+    <div class="max-w-4xl mx-auto px-6">
+      <h2 class="font-heading font-light text-text-heading uppercase tracking-[0.3em]" style="font-size: clamp(1.4rem, 3.5vw, 2.2rem);">Teaching</h2>
+      <div class="mt-12 divide-y divide-white/[0.08]">
+        {teaching.map(t => (
+          <div class="grid md:grid-cols-4 gap-2 md:gap-8 py-8">
+            <p class="text-accent-gold text-sm">{t.years}</p>
+            <div class="md:col-span-3">
+              <h3 class="font-heading font-light text-text-heading uppercase tracking-[0.15em]">{t.place}</h3>
+              <p class="font-body font-light text-text-primary text-sm leading-relaxed mt-3">{t.role}</p>
+              {t.link && <a href={t.link} class="inline-block mt-4 font-heading text-accent-gold uppercase text-xs tracking-[0.15em] hover:text-accent-gold-hover transition-colors">See the shows &rarr;</a>}
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- EDIT: GET INVOLVED -->
+  <section class="bg-bg-primary py-20 md:py-28 px-6 text-center" data-section="get-involved">
+    <h2 class="font-heading font-light text-text-heading uppercase tracking-[0.3em]" style="font-size: clamp(1.4rem, 3.5vw, 2.2rem);">Get involved</h2>
+    <p class="font-body font-light text-text-primary leading-relaxed mt-6 max-w-xl mx-auto">Bring a workshop to your school or organization, partner on an event, or join as an artist or volunteer.</p>
+    <a href="/book#contact" class="btn-gold inline-block mt-10 px-10 py-3 bg-accent-gold text-bg-deep uppercase text-sm tracking-[0.15em] font-heading hover:bg-accent-gold-hover transition-colors">Get in touch</a>
+  </section>
+</BaseLayout>
