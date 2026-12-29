@@ -1,6 +1,3 @@
-/hire /book 301
-/hire/ /book/ 301
-/contact /book/#contact 301
-/contact/ /book/#contact 301
-/video /gallery 301
-/video/ /gallery/ 301
+/hire /booking/ 301
+/contact /booking/#contact 301
+/video /gallery/ 301
