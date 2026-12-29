@@ -8,7 +8,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   <!-- Section 1: Hero -->
   <!-- EDIT: HERO -->
   <section class="relative min-h-screen flex items-center justify-center bg-bg-primary overflow-hidden" data-section="hero">
-    <img src="/images/New Photos/IMG_5318.jpeg" alt="Simago standing by a lake among tall reeds" class="absolute inset-0 w-full h-full object-cover" /> <!-- EDIT: hero background image -->
+    <img src="/images/site/home-lake.jpg" alt="Simago standing by a lake among tall reeds" class="absolute inset-0 w-full h-full object-cover" /> <!-- EDIT: hero background image -->
     <div class="relative z-10 text-center px-6">
       <div class="inline-block px-8 py-6">
         <h1 class="font-heading font-light text-text-heading uppercase mt-16" style="font-size: clamp(2.5rem, 8vw, 5rem); letter-spacing: 0.35em; text-shadow: 0 0 12px rgba(0,0,0,0.9), 0 0 24px rgba(0,0,0,0.7), 0 2px 20px rgba(0,0,0,0.6);">
@@ -23,6 +23,24 @@ import BaseLayout from '../layouts/BaseLayout.astro';
           <span>Storyteller.</span>
           <span>Mystic of God.</span>
         </p> <!-- EDIT: hero subtitle -->
+      </div>
+    </div>
+  </section>
+
+  <!-- New releases: Rooted + album -->
+  <section class="bg-bg-deep py-20 md:py-28" data-section="releases">
+    <div class="max-w-5xl mx-auto px-6 grid md:grid-cols-2 gap-14 md:gap-0 text-center">
+      <div class="md:px-10">
+        <p class="font-heading text-accent-gold uppercase text-xs tracking-[0.2em]">Single and music video</p>
+        <h2 class="font-heading font-light text-text-heading uppercase tracking-[0.3em] mt-4" style="font-size: clamp(1.8rem, 4.5vw, 2.8rem);">Rooted</h2>
+        <p class="font-heading text-text-heading tracking-[0.1em] mt-4">January 9, 2027</p>
+        <p class="font-body font-light text-text-muted mt-4 leading-relaxed">Directed and produced by Simago.</p>
+      </div>
+      <div class="md:px-10 md:border-l md:border-white/15">
+        <p class="font-heading text-accent-gold uppercase text-xs tracking-[0.2em]">The debut album</p>
+        <h2 class="font-heading font-light text-text-heading uppercase tracking-[0.12em] mt-4" style="font-size: clamp(1.5rem, 3.6vw, 2.3rem); line-height:1.25;">The Healer Emcee</h2>
+        <p class="font-heading text-text-heading tracking-[0.1em] mt-4">January 11, 2027</p>
+        <p class="font-body font-light text-text-muted mt-4 leading-relaxed">Raps and poems about healing. An experience, an offering and an ode to wisdom.</p>
       </div>
     </div>
   </section>
@@ -48,14 +66,24 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         <span class="text-accent-gold">Healer Hop™</span> — a genre of Simago's own making: hip-hop and jazz-inflected alternative music woven together with healing tones, singing bowl frequencies, and meditative soundscapes.
       </p> <!-- EDIT: music intro / Healer Hop definition -->
 
-      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-6 mt-14">
+      <div class="grid grid-cols-2 sm:grid-cols-3 gap-6 md:gap-8 mt-14 max-w-4xl mx-auto">
         <!-- Track 1: Stay — not yet released, so it's marked Coming Soon instead of linking out -->
         <div class="group block">
           <div class="relative aspect-square overflow-hidden rounded-lg border border-white/[0.08] group-hover:border-accent-gold/30 transition-colors">
-            <img src="/images/New Photos/stay-cover.jpg" alt="Stay — single cover art" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+            <img src="/images/site/stay-cover.jpg" alt="Stay — single cover art" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
             <span class="absolute top-2 right-2 px-2 py-1 bg-bg-deep/80 border border-accent-gold/40 text-accent-gold text-[10px] uppercase tracking-[0.1em] rounded">Coming Soon</span>
           </div>
           <p class="font-heading text-text-heading uppercase text-xs tracking-[0.2em] mt-3">Stay</p>
+          <p class="text-text-muted text-xs mt-1">From the album The Healer Emcee</p>
+        </div>
+
+        <!-- Mask Off: album track, not yet released -->
+        <div class="group block">
+          <div class="relative aspect-square overflow-hidden rounded-lg border border-white/[0.08]">
+            <img src="/images/site/mask.jpg" alt="Mask Off, track art: Simago with eyes closed beside a mask" class="w-full h-full object-cover" style="object-position:center 70%" loading="lazy" />
+            <span class="absolute top-2 right-2 px-2 py-1 bg-bg-deep/80 border border-accent-gold/40 text-accent-gold text-[10px] uppercase tracking-[0.1em] rounded">Coming Soon</span>
+          </div>
+          <p class="font-heading text-text-heading uppercase text-xs tracking-[0.2em] mt-3">Mask Off</p>
           <p class="text-text-muted text-xs mt-1">From the album The Healer Emcee</p>
         </div>
 
@@ -63,7 +91,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         <!-- EDIT: this links to the whole album for now — swap in a direct song link once you have one -->
         <a href="https://open.spotify.com/album/7gHLogvCgoiXKdbhU10nGa?si=nFTe8-w5S1608mzSlYRYuQ" target="_blank" rel="noopener noreferrer" class="group block" data-sound="chime">
           <div class="aspect-square overflow-hidden rounded-lg border border-white/[0.08] group-hover:border-accent-gold/30 transition-colors">
-            <img src="/images/New Photos/the-journey-cover.jpg" alt="The Journey — single cover art" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+            <img src="/images/site/journey-cover.jpg" alt="The Journey — single cover art" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
           </div>
           <p class="font-heading text-text-heading uppercase text-xs tracking-[0.2em] mt-3">The Journey</p>
           <p class="text-text-muted text-xs mt-1">feat. Simago — single from The Royalty Summit</p>
@@ -74,7 +102,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         <!-- EDIT: this links to the whole album for now — swap in a direct song link once you have one -->
         <a href="https://open.spotify.com/album/7gHLogvCgoiXKdbhU10nGa?si=nFTe8-w5S1608mzSlYRYuQ" target="_blank" rel="noopener noreferrer" class="group block" data-sound="chime">
           <div class="aspect-square overflow-hidden rounded-lg border border-white/[0.08] group-hover:border-accent-gold/30 transition-colors">
-            <img src="/images/New Photos/royalty-summit-cover.jpg" alt="Voice of My Own — The Royalty Summit album cover" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+            <img src="/images/site/royalty-cover.jpg" alt="Voice of My Own — The Royalty Summit album cover" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
           </div>
           <p class="font-heading text-text-heading uppercase text-xs tracking-[0.2em] mt-3">Voice of My Own</p>
           <p class="text-text-muted text-xs mt-1">feat. Simago — single from The Royalty Summit</p>
@@ -113,16 +141,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   <!-- Section 4: Video -->
   <!-- EDIT: VIDEO -->
   <section class="relative min-h-[70vh] flex items-center justify-center overflow-hidden" data-section="video">
-    <video
-      autoplay
-      muted
-      loop
-      playsinline
-      class="absolute inset-0 w-full h-full object-cover"
-      aria-hidden="true"
-    >
-      <source src="/video/homepage-see-loop.mp4" type="video/mp4" /> <!-- EDIT: video background loop -->
-    </video>
+    <img src="/images/site/shore.jpg" alt="Simago walking a stony shore, fabric flying behind her" class="absolute inset-0 w-full h-full object-cover" loading="lazy" />
     <div class="absolute inset-0 bg-black/60"></div>
     <div class="relative z-10 text-center px-6 max-w-3xl">
       <h2 class="font-heading font-light text-text-heading uppercase tracking-[0.35em]" style="font-size: clamp(1.5rem, 4vw, 2.5rem);">
@@ -172,22 +191,16 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
       <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 mt-14">
         <a href="/theatre" class="group block">
-          <div class="aspect-[3/4] overflow-hidden rounded-lg">
-            <img src="/images/theatre/stars-belong.webp" alt="The Stars Belong to All of Us" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" /> <!-- EDIT: theatre work 1 image -->
-          </div>
-          <p class="font-heading text-text-heading uppercase text-xs tracking-[0.15em] mt-3">The Stars Belong to All of Us</p> <!-- EDIT: theatre work 1 title -->
+          <div class="aspect-[3/4] overflow-hidden rounded-lg"><img src="/images/theatre/stars-belong.webp" alt="The Stars Belong to All of Us, show artwork" class="w-full h-full object-cover" loading="lazy" /></div>
+          <p class="font-heading text-text-heading uppercase text-sm tracking-[0.12em] mt-4">The Stars Belong to All of Us</p><p class="text-text-muted text-sm mt-1">2025, Director</p>
         </a>
         <a href="/theatre" class="group block">
-          <div class="aspect-[3/4] overflow-hidden rounded-lg">
-            <img src="/images/theatre/florecer.jpeg" alt="Florecer — To Bloom" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" /> <!-- EDIT: theatre work 2 image -->
-          </div>
-          <p class="font-heading text-text-heading uppercase text-xs tracking-[0.15em] mt-3">Florecer — To Bloom</p> <!-- EDIT: theatre work 2 title -->
+          <div class="aspect-[3/4] overflow-hidden rounded-lg"><img src="/images/theatre/florecer.jpeg" alt="Florecer: To Bloom, show artwork" class="w-full h-full object-cover" loading="lazy" /></div>
+          <p class="font-heading text-text-heading uppercase text-sm tracking-[0.12em] mt-4">Florecer: To Bloom</p><p class="text-text-muted text-sm mt-1">2024, Director and Co-Playwright</p>
         </a>
         <a href="/theatre" class="group block">
-          <div class="aspect-[3/4] overflow-hidden rounded-lg">
-            <img src="/images/theatre/achievement-gap.webp" alt="Caught in the Achievement Gap" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" /> <!-- EDIT: theatre work 3 image -->
-          </div>
-          <p class="font-heading text-text-heading uppercase text-xs tracking-[0.15em] mt-3">Caught in the Achievement Gap</p> <!-- EDIT: theatre work 3 title -->
+          <div class="aspect-[3/4] overflow-hidden rounded-lg"><img src="/images/theatre/achievement-gap.webp" alt="Caught in the Achievement Gap, show artwork" class="w-full h-full object-cover" loading="lazy" /></div>
+          <p class="font-heading text-text-heading uppercase text-sm tracking-[0.12em] mt-4">Caught in the Achievement Gap</p><p class="text-text-muted text-sm mt-1">2023, Director</p>
         </a>
       </div>
 
@@ -205,7 +218,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     <div class="max-w-6xl mx-auto px-6">
       <div class="grid md:grid-cols-2 gap-12 items-center">
         <div class="aspect-[3/4] overflow-hidden rounded-lg">
-          <img src="/images/IMG_2003.jpg" alt="Simago portrait" class="w-full h-full object-cover" loading="lazy" /> <!-- EDIT: about portrait image -->
+          <img src="/images/site/gold.jpg" alt="Simago framed by gold patterned fabric" class="w-full h-full object-cover" loading="lazy" /> <!-- EDIT: about portrait image -->
         </div>
         <div>
           <h2 class="font-heading font-light text-text-heading uppercase tracking-[0.35em]" style="font-size: clamp(1.5rem, 4vw, 2.5rem);">
@@ -243,7 +256,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
           </a> <!-- EDIT: hire link text -->
         </div>
         <div class="order-1 md:order-2 aspect-[3/4] overflow-hidden rounded-lg">
-          <img src="/images/IMG_7058.jpg" alt="Simago among flowers and greenery" class="w-full h-full object-cover" loading="lazy" /> <!-- EDIT: hire image -->
+          <img src="/images/site/gate.jpg" alt="Simago in a white shirt beside an iron gate" class="w-full h-full object-cover" loading="lazy" /> <!-- EDIT: hire image -->
         </div>
       </div>
     </div>
@@ -252,8 +265,8 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   <!-- Section 8: Contact (footer with background image) -->
   <!-- EDIT: CONTACT -->
   <section
-    class="relative py-24 md:py-32 bg-cover bg-center"
-    style="background-image: url('/images/IMG_1998_wide.jpg');"
+    class="relative py-24 md:py-32 bg-cover"
+    style="background-position:center 30%; background-image: url('/images/site/blue-film.jpg');"
     data-section="contact"
   >
     <div class="absolute inset-0 bg-black/65"></div>
@@ -266,7 +279,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       </p> <!-- EDIT: contact intro -->
       <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mt-10">
         <a href="mailto:simagomusic@gmail.com" class="btn-gold px-8 py-3 bg-accent-gold text-bg-deep uppercase text-sm tracking-[0.15em] font-heading hover:bg-accent-gold-hover transition-colors">Email</a> <!-- EDIT: contact email address -->
-        <a href="/contact" class="px-8 py-3 border border-accent-gold text-text-heading uppercase text-sm tracking-[0.15em] font-heading hover:bg-accent-gold hover:text-bg-deep transition-all" data-sound="chime">Contact Form</a> <!-- EDIT: contact form button text -->
+        <a href="/contact" class="px-8 py-3 border border-accent-gold text-text-heading uppercase text-sm tracking-[0.15em] font-heading hover:bg-accent-gold hover:text-bg-deep transition-all" data-sound="chime">Contact</a> <!-- EDIT: contact button text -->
       </div>
       <div class="mt-16 space-y-2">
         <p class="text-text-muted text-sm tracking-[0.1em]">Oakland, CA</p> <!-- EDIT: location line -->

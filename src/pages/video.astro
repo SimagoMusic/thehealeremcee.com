@@ -5,20 +5,38 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 <BaseLayout title="Video — Simago" description="Live performance, music videos, sound healing, and behind the scenes.">
   <!-- Header -->
   <!-- EDIT: HERO -->
-  <section class="relative min-h-[60vh] flex items-center justify-center bg-bg-deep">
-    <div class="text-center px-6">
+  <section class="relative min-h-[60vh] flex items-center justify-center bg-cover" style="background-position:center 45%; background-image:url('/images/site/shore.jpg');">
+    <div class="absolute inset-0 bg-black/55"></div>
+    <div class="relative z-10 text-center px-6">
       <h1 class="font-heading font-light text-text-heading uppercase tracking-[0.35em]" style="font-size: clamp(1.5rem, 4vw, 2.5rem);">Video</h1> <!-- EDIT: hero heading -->
       <p class="font-heading font-light text-text-muted uppercase tracking-[0.15em] mt-6 text-xs sm:text-sm max-w-lg mx-auto">Live performance. Music videos. Sound healing. Behind the scenes.</p> <!-- EDIT: hero tagline -->
     </div>
   </section>
 
-  <!-- Coming Soon Section -->
-  <!-- EDIT: COMING SOON -->
-  <section class="bg-bg-primary py-24 md:py-32 min-h-[40vh] flex items-center" data-section="video-coming-soon">
-    <div class="max-w-2xl mx-auto px-6 text-center">
-      <p class="font-body font-light text-text-primary text-lg leading-relaxed">Video content is on the way.</p> <!-- EDIT: coming soon heading -->
-      <p class="font-body font-light text-text-muted mt-6 leading-relaxed">Live recordings, press appearances, and behind-the-scenes from the studio and the stage. Check back soon.</p> <!-- EDIT: coming soon paragraph -->
-      <a href="https://instagram.com/_simago" target="_blank" rel="noopener noreferrer" class="inline-block mt-10 font-heading text-accent-gold uppercase text-sm tracking-[0.15em] hover:text-accent-gold-hover transition-colors" data-sound="chime">Follow @_simago on Instagram &rarr;</a> <!-- EDIT: instagram link text -->
+  <section class="bg-bg-primary py-20 md:py-28" data-section="videos">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="text-center mb-20">
+        <p class="font-heading text-accent-gold uppercase text-xs tracking-[0.2em]">Premieres January 9, 2027</p>
+        <h2 class="font-heading font-light text-text-heading uppercase tracking-[0.3em] mt-4" style="font-size: clamp(1.8rem, 4.5vw, 2.8rem);">Rooted</h2>
+        <p class="font-body font-light text-text-muted mt-4">Directed and produced by Simago.</p>
+      </div>
+      <div class="grid sm:grid-cols-2 gap-10">
+        <a href="https://www.youtube.com/watch?v=HRQqPA6liNk" target="_blank" rel="noopener noreferrer" class="group block">
+          <div class="aspect-video overflow-hidden rounded-lg border border-white/[0.15] group-hover:border-accent-gold/40 transition-colors">
+            <img src="https://img.youtube.com/vi/HRQqPA6liNk/hqdefault.jpg" alt="Demon in my Head, video" class="w-full h-full object-cover" loading="lazy" />
+          </div>
+          <p class="font-heading text-text-heading uppercase tracking-[0.15em] mt-4">Demon in my Head</p>
+          <p class="text-accent-gold text-sm mt-1">Watch on YouTube</p>
+        </a>
+        <a href="https://www.youtube.com/watch?v=LABd291ZTDo" target="_blank" rel="noopener noreferrer" class="group block">
+          <div class="aspect-video overflow-hidden rounded-lg border border-white/[0.15] group-hover:border-accent-gold/40 transition-colors">
+            <img src="https://img.youtube.com/vi/LABd291ZTDo/hqdefault.jpg" alt="I Am the Moon, video" class="w-full h-full object-cover" loading="lazy" />
+          </div>
+          <p class="font-heading text-text-heading uppercase tracking-[0.15em] mt-4">I Am the Moon</p>
+          <p class="text-accent-gold text-sm mt-1">Watch on YouTube</p>
+        </a>
+      </div>
+      <p class="text-center mt-16"><a href="https://instagram.com/_simago" target="_blank" rel="noopener noreferrer" class="font-heading text-accent-gold uppercase text-sm tracking-[0.15em]">Follow @_simago on Instagram &rarr;</a></p>
     </div>
   </section>
 </BaseLayout>

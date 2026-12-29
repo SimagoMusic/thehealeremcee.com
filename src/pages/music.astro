@@ -1,21 +1,20 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import AudioPlayer from '../components/AudioPlayer.astro';
 
 const releases = [
   {
     title: 'Sound of Soul',
     year: 2026,
     format: 'Full-length Album',
-    image: '/images/red-seat/S8z.jpg',
+    image: '/images/site/reeds-profile.jpg',
     description: 'Small ensemble. Modal, improvisational. Crystal singing bowls, chimes, gong, and tuning forks.',
     stripeLink: '#',
   },
   {
-    title: 'Simago & The Healers',
+    title: 'SIMAGO and The Healerz',
     year: 2025,
     format: 'Music Group',
-    image: '/images/IMG_1998.jpg',
+    image: '/images/site/healerz-live.jpg',
     description: 'Collaborative ensemble project blending live instrumentation with healing frequencies.',
     stripeLink: '#',
   },
@@ -23,7 +22,7 @@ const releases = [
     title: 'I Am the Moon',
     year: 2022,
     format: 'Single',
-    image: '/images/IMG_3292.jpg',
+    image: '/images/site/reeds-facing.jpg',
     description: 'A meditation on intuition, cycles, and feminine power.',
     stripeLink: '#',
   },
@@ -34,7 +33,7 @@ const releases = [
   <!-- Header -->
   <section
     class="relative min-h-[60vh] flex items-center justify-center bg-cover bg-center"
-    style="background-image: url('/images/IMG_1998.jpg');"
+    style="background-image: url('/images/site/studio.jpg');"
   >
     <div class="absolute inset-0 bg-black/55"></div>
     <div class="relative z-10 text-center">
@@ -51,17 +50,15 @@ const releases = [
     <div class="max-w-5xl mx-auto px-6">
       <div class="grid md:grid-cols-2 gap-12 items-center">
         <div class="aspect-square overflow-hidden rounded-lg">
-          <img src="/images/red-seat/S8z.jpg" alt="Sound of Soul album artwork — Simago standing with gold textile" class="w-full h-full object-cover" loading="lazy" /> <!-- EDIT: featured album artwork -->
+          <img src="/images/site/gold.jpg" alt="Simago framed by gold patterned fabric" class="w-full h-full object-cover" loading="lazy" /> <!-- EDIT: featured album artwork -->
         </div>
         <div>
           <h2 class="font-heading font-light text-text-heading uppercase tracking-[0.25em]" style="font-size: clamp(1rem, 2.5vw, 1.5rem);">
-            Sound of Soul
+            The Healer Emcee
           </h2> <!-- EDIT: featured release title -->
-          <p class="text-text-muted text-sm tracking-[0.1em] mt-2">2026 — Full-length Album</p> <!-- EDIT: featured release year and format -->
-          <p class="font-body font-light text-text-primary mt-6 leading-relaxed">Small ensemble. Modal, improvisational. Crystal singing bowls, chimes, gong, and tuning forks.</p> <!-- EDIT: featured release description -->
-          <div class="mt-8">
-            <AudioPlayer title="Sound of Soul Preview" />
-          </div>
+          <p class="text-text-muted text-sm tracking-[0.1em] mt-2">January 11, 2027 · The debut album</p> <!-- EDIT: featured release year and format -->
+          <p class="font-body font-light text-text-primary mt-6 leading-relaxed">Raps and poems about healing. An experience, an offering and an ode to wisdom. Hip hop, spiritual jazz, poetry and sound healing.</p>
+          <p class="font-body font-light text-text-primary mt-4 leading-relaxed">First single, Rooted, with its music video: January 9, 2027.</p> <!-- EDIT: featured release description -->
           <span
             class="inline-block mt-8 px-8 py-3 border border-accent-gold/40 text-accent-gold/70 uppercase text-sm tracking-[0.15em] font-heading"
           >
@@ -98,9 +95,6 @@ const releases = [
               <p class="font-body font-light text-text-primary text-sm mt-3 leading-relaxed">
                 {release.description}
               </p>
-              <div class="flex items-center gap-4 mt-6">
-                <AudioPlayer title={release.title} />
-              </div>
               <span
                 class="inline-block mt-4 px-6 py-2 border border-accent-gold/40 text-accent-gold/70 uppercase text-xs tracking-[0.15em] font-heading"
               >
@@ -120,6 +114,7 @@ const releases = [
       <h2 class="font-heading font-light text-text-heading uppercase tracking-[0.35em]" style="font-size: clamp(1.5rem, 4vw, 2.5rem);">
         Sound Healing
       </h2> <!-- EDIT: sound healing heading -->
+      <img src="/images/site/bowls-live.jpg" alt="Simago playing crystal singing bowls with a live ensemble" class="w-full h-auto rounded-lg mt-10" loading="lazy" />
       <p class="font-body font-light text-text-primary mt-6 leading-relaxed">
         Crystal singing bowls. Gongs. Chimes. Tuning forks.<br />
         Positive vibrational tones woven with words rooted in sacral wisdom,
