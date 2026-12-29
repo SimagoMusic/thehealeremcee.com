@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 
-const shows: { title: string; year: any; role: string; venue: string; description: string; link?: string; image?: string; alt?: string; video?: string }[] = [
+const shows: { title: string; year: any; role: string; venue: string; description: string; link?: string; image?: string; alt?: string; video?: string; art?: string }[] = [
   {
     title: 'Breathing the Soil',
     image: '/images/theatre/breathing-the-soil.jpg',
@@ -31,6 +31,7 @@ const shows: { title: string; year: any; role: string; venue: string; descriptio
   },
   {
     title: 'Los Sueños Son Gratis / Dreams Are Free',
+    art: 'Trinidad Escobar',
     image: '/images/theatre/dreams-are-free.webp',
     year: '2025',
     role: 'Co-Director, with Maica Folch / Co-Playwright',
@@ -130,6 +131,7 @@ const shows: { title: string; year: any; role: string; venue: string; descriptio
           {show.image && (
             <div class={`md:col-span-2 ${i % 2 !== 0 ? 'md:order-2' : ''}`}>
               <img src={show.image} alt={show.alt || `${show.title}, show artwork`} class="w-full max-w-sm mx-auto h-auto rounded-lg" loading="lazy" />
+              {show.art && <p class="text-text-muted text-xs mt-3 max-w-sm mx-auto">Artwork by {show.art}</p>}
             </div>
           )}
           {/* Text — 40% width (2/5 cols) */}
