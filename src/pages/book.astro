@@ -1,0 +1,100 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const services = [
+  {
+    title: 'Simago, solo',
+    description: 'Hip hop, spoken word and poetry with live singing bowls. For concerts, festivals and curated events.',
+    icon: '♪',
+  },
+  {
+    title: 'Simago and The Healerz',
+    description: 'The full live band: hip hop, jazz, improvisation and sound healing in one room.',
+    icon: '◎',
+  },
+  {
+    title: 'Directing and Playwriting',
+    description: 'Original theater developed with communities. For commissions, residencies and collaborations.',
+    icon: '✦',
+  },
+  {
+    title: 'Talks, Workshops and Residencies',
+    description: 'Artist talks, workshops and curriculum in community-engaged, trauma-informed arts education. Bilingual, English and Spanish.',
+    icon: '◇',
+  },
+];
+
+const partners = [
+  'American Conservatory Theater (A.C.T.)',
+  'Kaiser Permanente Educational Theater',
+  'San Francisco Bay Area Theatre Company (SFBATCO)',
+  '826 Valencia',
+  'Oakstop Alliance',
+  'Psyched Radio',
+  'Portland Radio Project',
+];
+---
+
+<BaseLayout title="Book — Simago" description="Book Simago for performances, directing, artist talks, workshops and residencies.">
+  <!-- Header -->
+  <!-- EDIT: HEADER -->
+  <section
+    class="relative min-h-[60vh] flex items-center justify-center bg-cover"
+    style="background-position:center 12%; background-image: url('/images/site/gate.jpg');"
+  >
+    <div class="absolute inset-0 bg-black/55"></div>
+    <div class="relative z-10 text-center">
+      <h1 class="font-heading font-light text-text-heading uppercase tracking-[0.35em]" style="font-size: clamp(1.5rem, 4vw, 2.5rem);">Book</h1> <!-- EDIT: page heading -->
+    </div>
+  </section>
+
+  <!-- Services Grid -->
+  <section class="bg-bg-primary py-20 md:py-28" data-section="services">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="grid md:grid-cols-2 gap-8">
+        {services.map(service => (
+          <div class="border border-white/[0.08] bg-white/[0.03] rounded-lg p-8 hover:border-accent-gold/30 transition-colors">
+            <span class="text-accent-gold text-2xl">{service.icon}</span>
+            <h3 class="font-heading font-light text-text-heading uppercase tracking-[0.25em] text-sm mt-4">
+              {service.title}
+            </h3>
+            <p class="font-body font-light text-text-primary text-sm mt-4 leading-relaxed">
+              {service.description}
+            </p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- EDIT: SOUND WITH SI -->
+  <section class="bg-bg-primary pb-20 md:pb-28 px-6" data-section="sound-with-si">
+    <div class="max-w-3xl mx-auto text-center border border-accent-gold/20 rounded-lg p-8 md:p-12">
+      <p class="font-body font-light text-text-heading leading-snug" style="font-size: clamp(1.15rem, 2.2vw, 1.5rem);">Looking for a sound bath or a private session?</p>
+      <a href="https://soundwithsi.com" target="_blank" rel="noopener noreferrer" class="inline-block mt-6 font-heading text-accent-gold uppercase text-sm tracking-[0.15em] hover:text-accent-gold-hover transition-colors">Visit Sound with Sí &rarr;</a>
+    </div>
+  </section>
+
+  <!-- Partners -->
+  <!-- EDIT: PARTNERS -->
+  <section class="bg-bg-deep py-16 md:py-20" data-section="partners">
+    <div class="max-w-3xl mx-auto text-center px-6">
+      <h3 class="font-heading font-light text-text-heading uppercase tracking-[0.25em]" style="font-size: clamp(1rem, 2.5vw, 1.5rem);">Select Partners</h3> <!-- EDIT: partners heading -->
+      <div class="mt-8 flex flex-wrap justify-center gap-x-8 gap-y-3">
+        {partners.map(partner => (
+          <span class="text-text-muted text-sm">{partner}</span>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- EDIT: CONTACT -->
+  <section class="bg-bg-primary py-20 md:py-28" data-section="contact" id="contact">
+    <div class="max-w-2xl mx-auto text-center px-6">
+      <h2 class="font-heading font-light text-text-heading uppercase tracking-[0.35em]" style="font-size: clamp(1.5rem, 4vw, 2.5rem);">Contact</h2>
+      <p class="font-body font-light text-text-primary mt-6 leading-relaxed">For bookings, collaborations, press, or just to say hello.</p>
+      <a href="mailto:simagomusic@gmail.com" class="btn-gold inline-block mt-10 px-8 py-4 bg-accent-gold text-bg-deep text-sm tracking-[0.08em] font-heading hover:bg-accent-gold-hover transition-colors" data-sound="chime">simagomusic@gmail.com</a>
+      <p class="text-text-muted text-sm mt-8">Oakland, CA &middot; <a href="https://instagram.com/_simago" target="_blank" rel="noopener noreferrer" class="hover:text-accent-gold transition-colors">@_simago</a></p>
+    </div>
+  </section>
+</BaseLayout>
