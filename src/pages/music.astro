@@ -3,28 +3,36 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
 const releases = [
   {
-    title: 'Sound of Soul',
+    title: 'Stay',
     year: 2026,
-    format: 'Full-length Album',
-    image: '/images/site/reeds-profile.jpg',
-    description: 'Small ensemble. Modal, improvisational. Crystal singing bowls, chimes, gong, and tuning forks.',
-    stripeLink: '#',
+    format: 'Single',
+    image: '/images/site/stay-cover.jpg',
+    description: '',
+    link: 'https://music.apple.com/us/album/stay-single/6809772370',
+  },
+  {
+    title: 'I Am the Moon',
+    year: 2021,
+    format: 'Single',
+    image: '/images/site/reeds-facing.jpg',
+    description: 'A meditation on intuition, cycles, and feminine power.',
+    link: 'https://music.apple.com/us/artist/simago/1553112581',
+  },
+  {
+    title: 'The Royalty Summit',
+    year: 2022,
+    format: 'Featured on The Journey and Voice of My Own',
+    image: '/images/site/royalty-cover.jpg',
+    description: 'With Homeboy Sandman, James Wavey, Honest In 10Land and Mike Fish.',
+    link: 'https://open.spotify.com/album/7gHLogvCgoiXKdbhU10nGa',
   },
   {
     title: 'SIMAGO and The Healerz',
     year: 2025,
-    format: 'Music Group',
+    format: 'Live band',
     image: '/images/site/healerz-live.jpg',
     description: 'Collaborative ensemble project blending live instrumentation with healing frequencies.',
-    stripeLink: '#',
-  },
-  {
-    title: 'I Am the Moon',
-    year: 2022,
-    format: 'Single',
-    image: '/images/site/reeds-facing.jpg',
-    description: 'A meditation on intuition, cycles, and feminine power.',
-    stripeLink: '#',
+    link: '',
   },
 ];
 ---
@@ -111,11 +119,7 @@ const releases = [
               <p class="font-body font-light text-text-primary text-sm mt-3 leading-relaxed">
                 {release.description}
               </p>
-              <span
-                class="inline-block mt-4 px-6 py-2 border border-accent-gold/40 text-accent-gold/70 uppercase text-xs tracking-[0.15em] font-heading"
-              >
-                Coming Soon
-              </span>
+              {release.link && <a href={release.link} target="_blank" rel="noopener noreferrer" class="inline-block mt-4 px-6 py-2 border border-accent-gold/40 text-accent-gold uppercase text-xs tracking-[0.15em] font-heading hover:bg-accent-gold/10 transition-colors">Listen</a>}
             </div>
           </div>
         ))}
